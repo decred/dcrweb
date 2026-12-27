@@ -44,7 +44,7 @@
       url: https://github.com/decred/dcrdex/wiki/Client-Installation-and-Configuration
 
 - id: cryptopower
-  name: Cryptopower
+  name: Dreacot Wallet (Cryptopower)
   tags:
     - core_software
   highlight: true
