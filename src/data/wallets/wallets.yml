@@ -44,7 +44,7 @@
       url: https://github.com/decred/dcrdex/wiki/Client-Installation-and-Configuration
 
 - id: cryptopower
-  name: Cryptopower
+  name: Dreacot Wallet (Cryptopower)
   tags:
     - core_software
   highlight: true
@@ -61,7 +61,7 @@
     - title: Downloads and release notes
       url: https://github.com/crypto-power/cryptopower/releases/tag/v2.1.1
     - title: Website
-      url: https://cryptopower.dev
+      url: https://www.dreacotwallet.com
 
 - id: commandline
   name: Command-line app suite
