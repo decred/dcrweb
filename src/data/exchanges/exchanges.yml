@@ -130,3 +130,9 @@
   tags:
   name: BitMart
   highlight: false
+-
+  url: "https://www.cryptodispensers.com/crypto-swap?from=btc&to=dcr"
+  tags:
+    - "instant_exchange"
+  name: Crypto Dispensers
+  highlight: false
