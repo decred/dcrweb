@@ -131,7 +131,7 @@
   name: BitMart
   highlight: false
 -
-  url: "https://www.cryptodispensers.com/crypto-swap?from=btc&to=dcr"
+  url: "https://www.cryptodispensers.com/swap-decred"
   tags:
     - "instant_exchange"
   name: Crypto Dispensers
